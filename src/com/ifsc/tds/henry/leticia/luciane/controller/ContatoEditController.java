@@ -103,7 +103,7 @@ public class ContatoEditController {
 		} else {
 			Alert alerta = new Alert(Alert.AlertType.ERROR);
 			alerta.initOwner(this.janelaContatoEdit);
-			alerta.setTitle("Dados inv�lidos!");
+			alerta.setTitle("Dados inválidos!");
 			alerta.setHeaderText("Favor corrigir as seguintes informações:");
 			alerta.setContentText(mensagemErros);
 			alerta.showAndWait();

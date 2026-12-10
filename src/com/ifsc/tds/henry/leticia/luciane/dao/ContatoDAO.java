@@ -17,7 +17,7 @@ public class ContatoDAO implements DAO<Contato> {
 	}
 
 	@Override
-	public List getAll() {
+	public List<Contato> getAll() {
 		List<Contato> contatos = new ArrayList<Contato>();
 
 		String sql = "select * from contato";

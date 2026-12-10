@@ -1,4 +1,4 @@
-package ifsc.tds.henry.leticia.luciane.principal;
+package com.ifsc.tds.henry.leticia.luciane.principal;
 
 import com.ifsc.tds.henry.leticia.luciane.controller.ContatoListaController;
 
